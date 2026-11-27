@@ -8,6 +8,18 @@ I specialize in **React**, **TypeScript**, and **Next.js**, with a strong focus 
 
 ---
 
+## 🌟 Featured Projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| [**LinkGuardian**](https://github.com/Kinolog76/app-notifyaff) | SaaS that monitors affiliate links for micro-influencers and alerts before revenue is lost | Next.js 16 · TypeScript · Supabase · Zod · Resend · Vitest |
+| [**Mafia Rooms**](https://github.com/Kinolog76/app-nextjs-mafia) | Real-time rooms for the Mafia party game: video/voice, roles, phases, timers and voting | Next.js 15 · React 19 · WebRTC · Socket.IO · Zustand |
+| [**TemplateFlow**](https://github.com/Kinolog76/app-nextjs-templates-shop) | Store of Obsidian & Excel templates: catalog, cart, test checkout, protected downloads | Next.js 15 · TypeScript · Tailwind CSS 4 · SQLite |
+| [**OpenWispr**](https://github.com/Kinolog76/OpenWispr) | Free offline voice dictation for Windows: hold a hotkey, speak, local Whisper types the text | Python · Whisper |
+| [**Class Grabber**](https://github.com/Kinolog76/tool-vscode-class-grabber) | VS Code extension that generates CSS/SCSS selectors with BEM from HTML, Pug or JSX · [Marketplace](https://marketplace.visualstudio.com/items?itemName=VladyslavPashora.class-grabber) | JavaScript · VS Code API |
+
+---
+
 ## 🚀 What I Do
 
 - Build scalable **SPAs**, landing pages, dashboards, and admin panels
