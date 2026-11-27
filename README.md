@@ -2,7 +2,7 @@
 
 ## Front-End Developer | React • TypeScript • Next.js
 
-I'm a Front-End Developer with 2.5+ years of commercial experience building modern web applications, internal tools, analytics dashboards, and SEO-focused websites.
+I'm a Front-End Developer with 3 years of commercial experience building modern web applications, internal tools, analytics dashboards, and SEO-focused websites.
 
 I specialize in **React**, **TypeScript**, and **Next.js**, with a strong focus on clean architecture, reusable UI components, API integration, performance optimization, and maintainable code.
 
@@ -118,19 +118,24 @@ I specialize in **React**, **TypeScript**, and **Next.js**, with a strong focus 
 
 ## 🧰 Tools & Technologies
 
-**Frontend:** React, Next.js, TypeScript, JavaScript, HTML5, CSS3, SCSS, Tailwind CSS  
-**State & Data:** Redux, React Query, Axios, REST API, JWT  
+**Frontend:** React, Next.js, TypeScript, JavaScript (ES6+), HTML5, CSS3, Hugo  
+**State & Data:** Redux Toolkit, React Query (TanStack), Zustand, Context API, Axios, REST API, JWT  
 **Forms & Validation:** React Hook Form, Zod  
+**Styling:** Tailwind CSS, SCSS, styled-components, Bootstrap  
 **Testing:** Jest, React Testing Library  
+**Tooling:** Vite, Webpack, ESLint, Prettier, GitHub Actions, Git, Claude Code  
 **Backend Basics:** Node.js, Express, MongoDB  
-**Other:** Git, GitHub, GitLab, Figma, Pug, Hugo, Python, Scrapy
+**Other:** GitHub, GitLab, Figma, Pug, Python, Scrapy
 
 ---
 
 ## 📈 Professional Experience
 
-- **Front-End Developer** — NDA  
-  `Oct 2024 — Present`
+- **Front-End Developer** — 3A Team  
+  `May 2026 — Dec 2026`
+
+- **Front-End Developer** — AdversterX  
+  `Oct 2024 — May 2026`
 
 - **Front-End Engineer Intern** — EPAM Systems  
   `Aug 2024 — Oct 2024`
@@ -138,14 +143,19 @@ I specialize in **React**, **TypeScript**, and **Next.js**, with a strong focus 
 - **Front-End Developer** — Ocean Digital  
   `Sep 2023 — Aug 2024`
 
-- **HTML Developer** — ZUWEB  
-  `Jul 2023 — Sep 2024`
 ---
 
 ## 🎓 Education
 
 **Vinnytsia National Technical University**  
-Master's degree, Automobile Transport
+Master's degree, Automobile Transport · `2021 — 2022`  
+Bachelor's degree, Automobile Transport · `2017 — 2021`
+
+---
+
+## 🌍 Languages
+
+Ukrainian — Native · Russian — Native · English — B1 (Intermediate)
 
 ---
 
@@ -162,7 +172,7 @@ Master's degree, Automobile Transport
 ## 📫 Let's Connect
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/vladyslav-pashora/)
-- 📧 [vladyslav.pashora.work@gmail.com](mailto:vladyslav.pashora.work@gmail.com)
+- 📧 [vladyslav.pashora.dev@gmail.com](mailto:vladyslav.pashora.dev@gmail.com)
 - 💬 [Telegram](https://t.me/pashora_dev)
 - 🐙 [GitHub](https://github.com/Kinolog76)
 
